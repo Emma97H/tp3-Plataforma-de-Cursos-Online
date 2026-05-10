@@ -11,9 +11,9 @@
     --font-clean: 'Inter', sans-serif;
     
     /* Gamas de color extraídas de la foto de fondo */
-    --magenta-neón: #ff1cf7; /* Fucsia brillante de la espiral */
+    --magenta-neón: #1c86ff; /* Fucsia brillante de la espiral */
     --cian-neón: #1cffec; /* Cian brillante del centro de la espiral */
-    --magenta-gradient: linear-gradient(135deg, #ff1cf7, #b249f8); /* Gradiente del botón principal */
+    --magenta-gradient: linear-gradient(135deg, #1c86ff, #1c86ff); /* Gradiente del botón principal */
     --cian-subtle: rgba(28, 255, 236, 0.1); /* Brillo sutil cian para hover */
 }
 
@@ -115,12 +115,12 @@ button {
 .btn-primario {
     background: var(--magenta-gradient);
     color: white;
-    box-shadow: 0 4px 18px rgba(255, 28, 247, 0.3);
+    box-shadow: 0 4px 18px rgba(28, 89, 255, 0.3);
 }
 
 .btn-primario:hover {
     transform: translateY(-2px);
-    box-shadow: 0 6px 25px rgba(255, 28, 247, 0.5);
+    box-shadow: 0 6px 25px rgba(28, 89, 255, 0.3);
 }
 
 /* Botón secundario (Transparente con borde blanco) */
